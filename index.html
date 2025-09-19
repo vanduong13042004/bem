@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div>
+        <button href="" class="btn btn--success ">Go TO NEXT APPROVAL</button>
+        <button href="" class="btn btn--warn">OK</button>
+        <button href="" class="btn btn--danger">TRY AGAIN</button>
+    </div>
+    <div>
+         <button href="" class="btn btn--size-l btn--success ">Go TO NEXT APPROVAL</button>
+        <button href="" class="btn btn--size-l btn--warn btn--disabled">OK</button>
+       
+        <button href="" class="btn btn--size-l btn--danger">TRY AGAIN</button>
+    </div>
+    <div>
+        <button href="" class="btn btn--size-s btn--success ">Go TO NEXT APPROVAL</button>
+        <button href="" class="btn btn--size-s btn--warn">OK</button>
+        <button href="" class="btn btn--size-s btn--danger">TRY AGAIN</button>
+    </div>
+    <style>
+        body>div {
+            margin: auto;
+        }
+
+        body {
+            flex-direction: column;
+            display: flex;
+            justify-content: center;
+            /* căn ngang */
+            align-items: center;
+            /* căn dọc */
+            height: 100vh;
+            /* full màn hình */
+        }
+        .btn{
+            display: inline-block;
+            text-decoration: none ;
+            background-color: transparent;
+            border: none;
+            outline: none;
+            color: #fff;
+            padding: 12px 48px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: opacity .2s;
+            min-width: 100px;
+        }
+        .btn:hover{
+            opacity: 0.8;
+        }
+         .btn + .btn{
+            margin-left: 20px;
+         }
+        .btn--success{
+background-color: #71be35;
+
+        }
+        .btn--warn{
+background-color:#feb702 ;
+        }
+        .btn--danger{
+            background-color:#ff623e ;
+        }
+        .btn--disabled{
+            opacity: 0.5 !important;
+            cursor: default;
+        }
+    </style>
+</body>
+
+</html>

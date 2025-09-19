@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div>
+        <!-- success -->
+        <!-- <div class="toast toast--success">
+            <div class=" toast__icon ">
+                <i class="fa-solid fa-circle-check"></i>
+         </div>
+            <div class=" toast__body">
+                <h3 class=" toast__title">Success</h3>
+                <p class="toast__msg">kết nối tốt với internet(window, ubunto hoặc macos)</p>
+            </div>
+
+            <div class=" toast__close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div> -->
+        <!-- info -->
+        <!-- <div class="toast toast--info">
+            <div class=" toast__icon">
+                <i class="fa-solid fa-circle-check"></i>
+         </div>
+            <div class=" toast__body">
+                <h3 class=" toast__title">Info</h3>
+                <p class="toast__msg">kết nối tốt với internet(window, ubunto hoặc macos)</p>
+            </div>
+
+            <div class=" toast__close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div> -->
+        
+        <!-- waring -->
+        <!-- <div class="toast toast--warning">
+            <div class=" toast__icon">
+                <i class="fa-solid fa-circle-check"></i>
+         </div>
+            <div class=" toast__body">
+                <h3 class=" toast__title">Warning</h3>
+                <p class="toast__msg">kết nối tốt với internet(window, ubunto hoặc macos)</p>
+            </div>
+
+            <div class=" toast__close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div> -->
+        <!-- error -->
+        <!-- <div class="toast toast--error">
+            <div class=" toast__icon">
+                <i class="fa-solid fa-circle-check"></i>
+         </div>
+            <div class=" toast__body">
+                <h3 class=" toast__title">Error</h3>
+                <p class="toast__msg">kết nối tốt với internet(window, ubunto hoặc macos)</p>
+            </div>
+
+            <div class=" toast__close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div>  </div> -->
+    <div id="toast">
+        <div class="toast toast--success">
+            <div class=" toast__icon ">
+                <i class="fa-solid fa-circle-check"></i>
+         </div>
+            <div class=" toast__body">
+                <h3 class=" toast__title">Success</h3>
+                <p class="toast__msg">kết nối tốt với internet(window, ubunto hoặc macos)</p>
+            </div>
+
+            <div class=" toast__close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div>
+    </div>
+    <div>
+        <div class="btn btn--success">Show success toast</div>
+        <div class="btn btn--danger">Show error toast</div>
+    </div>
+    <script>
+        //Toast function
+        function toast ({title = '',
+        message ='',
+         type='',
+         duration=''
+
+        })
+   
+
+        
+        toast({
+            title: 'Success',
+            message:'kết nối tốt với internet(window, ubunto hoặc macos)', 
+            type: 'Success',
+            duration: 3000
+        })
+    </script>
+</body>
+</html>
